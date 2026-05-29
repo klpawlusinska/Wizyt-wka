@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Wizytówka - Anna Kowalska</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+  <header id="naglowek">
+    <div class="naglowek__logo">
+      <span class="naglowek__inicjaly">AK</span>
+      <span class="naglowek__imie">Anna Kowalska</span>
+    </div>
+    <nav class="naglowek__menu">
+      <a href="#hero">Start</a>
+      <a href="#umiejetnosci">Umiejętności</a>
+      <a href="#projekty">Projekty</a>
+      <a href="#formularz-kontakt">Kontakt</a>
+    </nav>
+    <button id="btn-motyw">Tryb ciemny</button>
+  </header>
+ 
+  <section id="hero" class="sekcja-hero">
+    <div class="hero__blok">
+      <img src="https://picsum.photos/180/180?random=10" alt="Anna Kowalska" class="hero__foto">
+      <h1 class="hero__imie">Anna Kowalska</h1>
+      <p class="hero__stanowisko"><span class="akcent">Projektantka Wnętrz i Zieleni</span></p>
+      <p class="hero__opis">Tworzę proste projekty wnętrz z dużą ilością roślin. Pomagam dobrać meble i dodatki.</p>
+      <a href="#formularz-kontakt" class="btn">Napisz do mnie</a>
+    </div>
+  </section>
+ 
+  <section id="umiejetnosci" class="sekcja">
+    <h2 class="sekcja__tytul">Moje umiejętności</h2>
+    <div class="kontener-skills">
+      
+      <div class="karta-skill">
+        <p class="karta-skill__nazwa">Projektowanie w SketchUp</p>
+        <progress max="100" value="80"></progress>
+      </div>
+
+      <div class="karta-skill">
+        <p class="karta-skill__nazwa">Dobór roślin doniczkowych</p>
+        <progress max="100" value="90"></progress>
+      </div>
+
+      <div class="karta-skill">
+        <p class="karta-skill__nazwa">Rysunek techniczny</p>
+        <progress max="100" value="70"></progress>
+      </div>
+
+    </div>
+  </section>
+ 
+  <section id="projekty" class="sekcja sekcja--ciemna">
+    <h2 class="sekcja__tytul">Moje Projekty</h2>
+    <div class="kontener-projektow">
+
+      <article class="karta-projekt">
+        <img src="https://picsum.photos/300/180?random=1" alt="Projekt 1" class="karta-projekt__img">
+        <div class="karta-projekt__tresc">
+          <h3 class="karta-projekt__naglowek">Nowoczesny Salon</h3>
+          <p class="karta-projekt__opis">Projekt małego salonu w bloku z użyciem jasnych kolorów i drewnianych dodatków.</p>
+          <a href="#" class="btn-link">Zobacz zdjęcia</a>
+        </div>
+      </article>
+
+      <article class="karta-projekt">
+        <img src="https://picsum.photos/300/180?random=2" alt="Projekt 2" class="karta-projekt__img">
+        <div class="karta-projekt__tresc">
+          <h3 class="karta-projekt__naglowek">Balkon w bloku</h3>
+          <p class="karta-projekt__opis">Aranżacja małego balkonu. Dużo wiszących roślin, drewniana podłoga i przytulne oświetlenie.</p>
+          <a href="#" class="btn-link">Zobacz zdjęcia</a>
+        </div>
+      </article>
+
+      <article class="karta-projekt">
+        <img src="https://picsum.photos/300/180?random=3" alt="Projekt 3" class="karta-projekt__img">
+        <div class="karta-projekt__tresc">
+          <h3 class="karta-projekt__naglowek">Biuro Domowe</h3>
+          <p class="karta-projekt__opis">Kącik do pracy zdalnej z ergonomicznym biurkiem i ścianą z zieloną tapetą.</p>
+          <a href="#" class="btn-link">Zobacz zdjęcia</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+ 
+  <section id="formularz-kontakt" class="sekcja">
+    <h2 class="sekcja__tytul">Kontakt</h2>
+    <form id="formularz" class="formularz-kontakt">
+      <div class="formularz-kontakt__grupa">
+        <label for="imie">Imię i nazwisko:</label>
+        <input type="text" id="imie" name="imie" required placeholder="Jan Kowalski">
+      </div>
+      <div class="formularz-kontakt__grupa">
+        <label for="email">Adres e-mail:</label>
+        <input type="email" id="email" name="email" required placeholder="twój@email.pl">
+      </div>
+      <div class="formularz-kontakt__grupa">
+        <label for="wiadomosc">Opisz swój pomysł:</label>
+        <textarea id="wiadomosc" name="wiadomosc" rows="4" required placeholder="Wpisz treść wiadomości..."></textarea>
+      </div>
+      <button type="submit" class="btn">Wyślij formularz</button>
+    </form>
+  </section>
+ 
+  <footer id="stopka">
+    <p>Copyright &copy; <span id="rok-copyright"></span> Anna Kowalska Studio</p>
+  </footer>
+ 
+</body>
+</html>

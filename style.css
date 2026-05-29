@@ -1,0 +1,212 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1e201e;
+  color: #e0e0e0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.sekcja {
+  padding: 60px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.sekcja--ciemna {
+  background-color: #141514;
+}
+
+.sekcja__tytul {
+  margin-bottom: 30px;
+  font-size: 1.8rem;
+  color: #ffffff;
+}
+
+.akcent {
+  color: #8da47e; 
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 25px;
+  background-color: #8da47e;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 10px;
+  border: none;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+#naglowek {
+  background-color: #141514;
+  padding: 20px;
+  border-bottom: 2px solid #2d302c;
+}
+.naglowek__logo {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.naglowek__inicjaly {
+  border: 1px solid #8da47e;
+  padding: 2px 6px;
+  border-radius: 5px;
+  color: #8da47e;
+}
+
+.naglowek__menu a {
+  color: #cccccc;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+#btn-motyw {
+  background: none;
+  border: 1px solid #555;
+  color: #ccc;
+  padding: 5px 10px;
+  border-radius: 5px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.sekcja-hero {
+  padding: 50px 20px;
+}
+
+.hero__blok {
+  max-width: 500px;
+  margin: 0 auto; 
+}
+
+.hero__foto {
+  border-radius: 50%;
+  border: 2px solid #8da47e;
+  margin-bottom: 15px;
+}
+
+.hero__imie {
+  font-size: 2.5rem;
+  margin-bottom: 5px;
+}
+
+.hero__stanowisko {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+}
+
+.kontener-skills {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.karta-skill {
+  background-color: #252824;
+  padding: 15px;
+  margin-bottom: 15px;
+  border: 1px solid #333631;
+  border-radius: 12px;
+}
+
+.karta-skill__nazwa {
+  margin-bottom: 8px;
+}
+
+progress {
+  width: 100%;
+  height: 12px;
+}
+
+.kontener-projektow {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.karta-projekt {
+  background-color: #1e201e;
+  margin-bottom: 30px;
+  border: 1px solid #2a2d28;
+  border-radius: 15px;
+  overflow: hidden; 
+}
+
+.karta-projekt__img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.karta-projekt__tresc {
+  padding: 20px;
+}
+
+.karta-projekt__naglowek {
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+}
+
+.karta-projekt__opis {
+  font-size: 0.9rem;
+  color: #b0b0b0;
+  margin-bottom: 15px;
+}
+
+.btn-link {
+  color: #8da47e;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.formularz-kontakt {
+  max-width: 450px;
+  margin: 0 auto;
+  background-color: #252824;
+  padding: 30px;
+  border: 1px solid #333631;
+  border-radius: 20px;
+}
+
+.formularz-kontakt__grupa {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.formularz-kontakt__grupa label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 0.9rem;
+}
+
+.formularz-kontakt__grupa input,
+.formularz-kontakt__grupa textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #444;
+  background-color: #141514;
+  color: #fff;
+  border-radius: 8px;
+}
+
+#stopka {
+  background-color: #141514;
+  padding: 30px;
+  font-size: 0.9rem;
+  border-top: 1px solid #2d302c;
+}
+
+.stopka__linki {
+  margin-bottom: 10px;
+}
+
+.stopka__linki a {
+  color: #ccc;
+  text-decoration: none;
+}
